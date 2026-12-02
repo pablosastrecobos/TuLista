@@ -1,4 +1,4 @@
-# 🛒 TuLista (`TULISTA.SASTRE.DEV`)
+# 🛒 TuLista ([tulista.sastre.dev](https://tulista.sastre.dev))
 
 Aplicación web colaborativa de listas de la compra en **tiempo real**, construida con **Elixir** y **Phoenix LiveView**. Pensada para organizar compras compartidas con familia o compañeros de piso de forma instantánea, sin registros ni contraseñas.
 
@@ -45,6 +45,10 @@ Aplicación web colaborativa de listas de la compra en **tiempo real**, construi
 │   └── static/             # CSS unificado, imágenes, manifest.json y sw.js
 └── docker-compose.yml      # Orquestación de servicios web y db
 ```
+
+---
+
+🌐 **Demo en vivo:** [https://tulista.sastre.dev](https://tulista.sastre.dev)
 
 ---
 
